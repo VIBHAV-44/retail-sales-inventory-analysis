@@ -1,0 +1,16 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data exports and secrets
+.env
+*.xlsx
+*.xls
+*.pbix
+
+# VS Code and OS files
+.vscode/
+.DS_Store
+Thumbs.db
