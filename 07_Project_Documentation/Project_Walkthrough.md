@@ -16,10 +16,5 @@
 12. Fill the insights report using actual numbers.
 13. Upload the folder to GitHub.
 
-## Suggested Interview Statement
-
-“I created an end-to-end retail analytics case study based on a simulated stakeholder request. I documented the business requirements in a BRD, cleaned the data, used SQL to answer business questions, and designed a Power BI dashboard for regional performance, profitability, and product demand. I also documented assumptions and limitations, especially the absence of actual inventory stock data.”
-
-## Honesty Note
-
-The included dashboard image is a professional mockup, not an actual interactive Power BI report. Before claiming that you built the dashboard, create it in Power BI and add your own screenshots and `.pbix` file.
+## Project Status
+The requirements document, SQL queries, cleaning checklist and dashboard plan are ready. The full dataset analysis, Power BI dashboard and findings are not done yet.
