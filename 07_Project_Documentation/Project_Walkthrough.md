@@ -12,7 +12,7 @@
 8. Create a Date table.
 9. Create DAX measures.
 10. Build the three dashboard pages.
-11. Replace the mockup with real dashboard screenshots.
+11. Add real dashboard screenshots.
 12. Fill the insights report using actual numbers.
 13. Upload the folder to GitHub.
 
